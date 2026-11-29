@@ -289,8 +289,8 @@ a:hover {
 
 .hero-lead {
   margin: 1.25rem 0 1.25rem;
-  font-size: 19px;
-  line-height: 1.5;
+  font-size: 17px;
+  line-height: 26px;
   color: var(--color-text);
 }
 
