@@ -956,8 +956,8 @@ a.btn-submit:active:not(:disabled) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   background: var(--color-primary-tint);
   color: var(--color-primary);
@@ -965,8 +965,8 @@ a.btn-submit:active:not(:disabled) {
 }
 
 .receive-icon svg {
-  width: 22px;
-  height: 22px;
+  width: 26px;
+  height: 26px;
 }
 
 .receive-num {
@@ -986,6 +986,21 @@ a.btn-submit:active:not(:disabled) {
 .receive-intro {
   color: var(--color-text-muted);
   margin-bottom: 1.25rem;
+}
+
+.h-icon {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.45rem;
+  vertical-align: -0.2em;
+  color: var(--color-primary);
+}
+
+.h-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 /* Vertical timeline */
