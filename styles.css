@@ -988,12 +988,6 @@ a.btn-submit:active:not(:disabled) {
   margin-bottom: 1.25rem;
 }
 
-.sample-doc-link {
-  color: var(--color-primary);
-  font-weight: 600;
-  text-decoration: underline;
-}
-
 .h-icon {
   display: inline-block;
   width: 1.2em;
